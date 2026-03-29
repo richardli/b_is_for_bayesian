@@ -1,0 +1,478 @@
+\documentclass[11pt]{article}
+
+% Page geometry
+\usepackage[paperheight=4.6in, paperwidth=5.7in, margin=0.5in]{geometry}
+
+% Font (Helvetica via fontspec — compile with xelatex)
+\usepackage{fontspec}
+\setmainfont{Helvetica}
+
+% Suppress page numbers
+\pagenumbering{gobble}
+
+% Packages
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{hyperref}
+\usepackage{titlesec}
+
+% Heading format: centered, no numbering
+\titleformat{\section}[block]{\huge\bfseries\centering}{}{}{}
+\titleformat{\subsection}[block]{\large\bfseries\centering}{}{}{}
+\titleformat{\subsubsection}[block]{\Large\centering}{}{}{}
+
+\titlespacing{\section}{0pt}{0.4cm}{0.2cm}
+\titlespacing{\subsection}{0pt}{0.2cm}{0.15cm}
+\titlespacing{\subsubsection}{0pt}{0.2cm}{0.15cm}
+
+% ============================================================
+\begin{document}
+\centering
+
+% ============================================================
+% COVER PAGE
+% ============================================================
+
+\begin{tikzpicture}[remember picture, overlay]
+  \node[inner sep=0] at (current page.center) {%
+    \includegraphics[width=\paperwidth,height=\paperheight]{figures/cover.png}};
+\end{tikzpicture}
+
+% ============================================================
+% DEDICATION PAGE
+% ============================================================
+
+\newpage
+
+\textit{The book is dedicated to Leo Mingzhun Li and Nanxun Ma,}
+
+\vspace*{0.3cm}
+
+\textit{and my past, current, and future Bayesian (or not) mentors, colleagues, and students.}
+
+\vspace*{0.4cm}
+
+\textit{For everyone who finds beauty in uncertainty.}
+
+\vspace*{0.3cm}
+
+\includegraphics[width=0.55\linewidth, height=2.2in, keepaspectratio]{figures/us.png}
+
+% ============================================================
+% A
+% ============================================================
+
+\newpage
+
+\subsection*{A is for Asymptotics,}
+
+a friend you never quite see, but who's always rooting for you in the long run.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/AA.png}
+
+% ============================================================
+% B
+% ============================================================
+
+\newpage
+
+\subsection*{B is for Bayes' Theorem,}
+
+a friend who's been with you since day one, and always makes you wiser.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/BB.png}
+
+% ============================================================
+% C
+% ============================================================
+
+\newpage
+
+\subsection*{C is for Credible Interval,}
+
+a friend who keeps you truthful, even when you're unsure.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/CC.png}
+
+% ============================================================
+% D
+% ============================================================
+
+\newpage
+
+\subsection*{D is for Data,}
+
+a friend who always has interesting stories for you.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/DD.png}
+
+% ============================================================
+% E
+% ============================================================
+
+\newpage
+
+\subsection*{E is for Exchangeability,}
+
+a friend who's fair and treats everyone the same (at least in your eyes).
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/EE.png}
+
+% ============================================================
+% F
+% ============================================================
+
+\newpage
+
+\subsection*{F is for Frequentist,}
+
+a friend who doesn't always see things your way, but you're friends anyway.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/FF.png}
+
+% ============================================================
+% G
+% ============================================================
+
+\newpage
+
+\subsection*{G is for Gibbs Sampler,}
+
+a patient friend who helps you solve things one step at a time.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/GG.png}
+
+% ============================================================
+% H
+% ============================================================
+
+\newpage
+
+\subsection*{H is for Hierarchical Model,}
+
+a friend with many friends, and they all help each other out.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/HH.png}
+
+% ============================================================
+% I
+% ============================================================
+
+\newpage
+
+\subsection*{I is for Importance Sampling,}
+
+a flexible friend who knows when to bring in the right voices.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/II.png}
+
+% ============================================================
+% J
+% ============================================================
+
+\newpage
+
+\subsection*{J is for Joint Distribution,}
+
+a group of friends who always stick together.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/JJ.png}
+
+% ============================================================
+% K
+% ============================================================
+
+\newpage
+
+\subsection*{K is for Kullback--Leibler Divergence,}
+
+a friend who gently shows you how different things really are.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/KK.png}
+
+% ============================================================
+% L
+% ============================================================
+
+\newpage
+
+\subsection*{L is for Likelihood,}
+
+a loyal friend who's (almost) always by your side.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/LL.png}
+
+% ============================================================
+% M
+% ============================================================
+
+\newpage
+
+\subsection*{M is for MCMC,}
+
+a friend who goes on long walks to really understand you.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/MM.png}
+
+% ============================================================
+% N
+% ============================================================
+
+\newpage
+
+\subsection*{N is for Normalizing Constant,}
+
+a friend you care about deeply, but your relationship is\ldots{} complicated.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/NN.png}
+
+% ============================================================
+% O
+% ============================================================
+
+\newpage
+
+\subsection*{O is for Objective Bayes,}
+
+a friend who always tries to stay neutral, but still has opinions deep down.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/OO.png}
+
+% ============================================================
+% P
+% ============================================================
+
+\newpage
+
+\subsection*{P is for Prior,}
+
+a friend who catches you when you're about to fall through the cracks.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/PP.png}
+
+% ============================================================
+% Q
+% ============================================================
+
+\newpage
+
+\subsection*{Q is for Quantile,}
+
+a friend who helps you divide things fairly.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/QQ.png}
+
+% ============================================================
+% R
+% ============================================================
+
+\newpage
+
+\subsection*{R is for R-hat,}
+
+a friend who checks to make sure everyone's on the same page.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/RR.png}
+
+% ============================================================
+% S
+% ============================================================
+
+\newpage
+
+\subsection*{S is for Shrinkage,}
+
+a friend who keeps your wild ideas in check.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/SS.png}
+
+% ============================================================
+% T
+% ============================================================
+
+\newpage
+
+\subsection*{T is for Trace Plot,}
+
+a friend who reminds you where you've been and how far you've come.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/TT.png}
+
+% ============================================================
+% U
+% ============================================================
+
+\newpage
+
+\subsection*{U is for Unnormalized Densities,}
+
+a friend who doesn't follow rules, but is full of meaning.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/UU.png}
+
+% ============================================================
+% V
+% ============================================================
+
+\newpage
+
+\subsection*{V is for Variational Bayes,}
+
+a friend who is full of tricks and always quick to find a smart shortcut.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/VV.png}
+
+% ============================================================
+% W
+% ============================================================
+
+\newpage
+
+\subsection*{W is for Watanabe--Akaike Information Criterion,}
+
+a friend who helps you choose wisely when the options are many.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/WW.png}
+
+% ============================================================
+% X
+% ============================================================
+
+\newpage
+
+\subsection*{X is for XGBoost,}
+
+a friend you should know, though they're not quite in your circle yet.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/XX.png}
+
+% ============================================================
+% Y
+% ============================================================
+
+\newpage
+
+\subsection*{Y is for $y^{\text{new}}$,}
+
+a friend who predicts with uncertainty.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/YY.png}
+
+% ============================================================
+% Z
+% ============================================================
+
+\newpage
+
+\subsection*{Z is for Z-score,}
+
+a friend who standardizes your widest deviations.
+
+\vspace{0.3cm}
+
+\includegraphics[width=\linewidth, height=2.2in, keepaspectratio]{figures/ZZ.png}
+
+% ============================================================
+% A TO Z AT A GLANCE
+% ============================================================
+
+\newpage
+
+\subsection*{A to Z at a Glance}
+
+\vspace{0.3cm}
+
+\small
+\begin{tabular}{cl@{\hspace{0.9cm}}cl}
+\textbf{A} & Asymptotics         & \textbf{N} & Normalizing Constant \\[0.15cm]
+\textbf{B} & Bayes' Theorem      & \textbf{O} & Objective Bayes \\[0.15cm]
+\textbf{C} & Credible Interval   & \textbf{P} & Prior \\[0.15cm]
+\textbf{D} & Data                & \textbf{Q} & Quantile \\[0.15cm]
+\textbf{E} & Exchangeability     & \textbf{R} & R-hat \\[0.15cm]
+\textbf{F} & Frequentist         & \textbf{S} & Shrinkage \\[0.15cm]
+\textbf{G} & Gibbs Sampler       & \textbf{T} & Trace Plot \\[0.15cm]
+\textbf{H} & Hierarchical Model  & \textbf{U} & Unnormalized Densities \\[0.15cm]
+\textbf{I} & Importance Sampling & \textbf{V} & Variational Bayes \\[0.15cm]
+\textbf{J} & Joint Distribution  & \textbf{W} & WAIC \\[0.15cm]
+\textbf{K} & KL Divergence       & \textbf{X} & XGBoost \\[0.15cm]
+\textbf{L} & Likelihood          & \textbf{Y} & $y^{\text{new}}$ \\[0.15cm]
+\textbf{M} & MCMC                & \textbf{Z} & Z-score \\
+\end{tabular}
+\normalsize
+
+% ============================================================
+% CLOSING NOTE
+% ============================================================
+
+\newpage
+
+\vspace*{1.2cm}
+
+\subsection*{A Note on the Illustrations}
+
+\vspace{0.3cm}
+
+\small
+This Bayesian children's alphabet book is motivated by the \textit{D is for Demography} book by Monica Alexander.
+
+\vspace{0.2cm}
+
+The illustrations in this book were created with the help of generative AI, inspired by the visual world of Studio Ghibli. The images are co-created with Google Gemini 3 using Nano Banana 2.
+
+\vspace{0.5cm}
+
+\textit{First edition, March 2026}
+\normalsize
+
+\end{document}
